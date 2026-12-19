@@ -1,0 +1,62 @@
+/* Blocks Release Metabox — admin-side editor styling. */
+
+.blocks-release-editor { margin: 0; }
+
+.blocks-release-field { margin-bottom: 20px; }
+
+.blocks-release-field:last-child { margin-bottom: 0; }
+
+.blocks-release-field label {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 6px;
+	color: #1d2327;
+}
+
+.blocks-release-count {
+	color: #2271b1;
+	font-weight: 400;
+	font-size: 12px;
+	margin-left: 6px;
+}
+
+.blocks-release-field input[type="text"],
+.blocks-release-field textarea {
+	font-size: 14px;
+	padding: 8px 12px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #fff;
+	transition: border-color 0.15s;
+}
+
+.blocks-release-field input[type="text"]:focus,
+.blocks-release-field textarea:focus {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+	outline: none;
+}
+
+.blocks-release-list {
+	font-family: Menlo, Consolas, Monaco, monospace;
+	font-size: 13px;
+	line-height: 1.6;
+}
+
+.blocks-release-sections {
+	display: grid;
+	grid-template-columns: repeat( 3, minmax( 0, 1fr ) );
+	gap: 16px;
+}
+
+@media ( max-width: 960px ) {
+
+	.blocks-release-sections { grid-template-columns: 1fr; }
+}
+
+/* Hide default WP slug box and main editor on the release CPT screen. */
+#edit-slug-box,
+#postdivrich {
+	display: none;
+}

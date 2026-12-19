@@ -1,0 +1,84 @@
+/**
+ * Blocks Admin
+ *
+ * @package Blocks
+ */
+
+#titlediv .inside p.description {
+	margin: 8px 2px 0;
+}
+
+span.shortcode {
+	display: inline-flex;
+	align-items: center;
+	background: #263440;
+	border-radius: 4px;
+	margin: 2px 0;
+	width: 100%;
+	max-width: 100%;
+}
+
+span.shortcode>input {
+	background: transparent;
+	color: #fff;
+	font-size: 12px;
+	font-family: monospace;
+	border: none;
+	box-shadow: none;
+	padding: 8px 12px;
+	margin: 0;
+	outline: none;
+	flex: 1;
+	min-width: 0;
+	width: auto;
+}
+
+span.shortcode>input:focus {
+	background: transparent;
+	color: #fff;
+	box-shadow: none;
+	outline: none;
+}
+
+span.shortcode>input::selection {
+	background: #4a5d6e;
+	color: #fff;
+}
+
+span.shortcode .shortcode-copy {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	background: transparent;
+	border: none;
+	color: #9ca3af;
+	padding: 8px 12px;
+	cursor: pointer;
+	font-size: 12px;
+	white-space: nowrap;
+	flex-shrink: 0;
+}
+
+span.shortcode .shortcode-copy:hover {
+	color: #fff;
+}
+
+span.shortcode .shortcode-copy svg {
+	flex-shrink: 0;
+}
+
+.postbox-container .postbox h3 {
+	border-bottom: 1px solid transparent;
+}
+
+.fixed .column-title {
+	width: 20%;
+}
+
+.fixed .column-shortcode {
+	width: 50%;
+}
+
+.blocks-hidden {
+	display: none !important;
+}
